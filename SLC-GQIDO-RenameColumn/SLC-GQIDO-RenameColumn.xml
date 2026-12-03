@@ -20,7 +20,8 @@
 	<Script>
 		<Exe id="1" type="csharp">
 			<Value><![CDATA[[Project:SLC-GQIDO-RenameColumn]]]></Value>
-			<!--<Param type="debug">true</Param>-->
+			<Param type="preCompile">true</Param>
+			<Param type="libraryName">RenameOperator</Param>
 			<Message></Message>
 		</Exe>
 	</Script>
